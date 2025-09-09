@@ -90,7 +90,7 @@ The command modifies the `product.json` file to change the extensions gallery UR
 ```json
 {
   "extensionsGallery": {
-    "serviceUrl": "https://mycompany.jfrog.io/artifactory/api/vscodeextensions/vscode-extensions/_apis/public/gallery"
+    "serviceUrl": "https://mycompany.jfrog.io/artifactory/api/aieditorextensions/vscode-extensions/_apis/public/gallery"
   }
 }
 ```
@@ -164,12 +164,12 @@ The command constructs download URLs in the following format:
 
 **Latest Version:**
 ```
-https://[artifactory-url]/artifactory/api/vscodeextensions/[repo-key]/_apis/public/gallery/publishers/[publisher]/extensions/[extension-name]/latest/vspackage
+https://[artifactory-url]/artifactory/api/aieditorextensions/[repo-key]/_apis/public/gallery/publishers/[publisher]/extensions/[extension-name]/latest/vspackage
 ```
 
 **Specific Version:**
 ```
-https://[artifactory-url]/artifactory/api/vscodeextensions/[repo-key]/_apis/public/gallery/publishers/[publisher]/extensions/[extension-name]/[version]/vspackage
+https://[artifactory-url]/artifactory/api/aieditorextensions/[repo-key]/_apis/public/gallery/publishers/[publisher]/extensions/[extension-name]/[version]/vspackage
 ```
 
 ## Prerequisites
@@ -274,7 +274,7 @@ If automatic configuration fails, you can manually configure VSCode:
 ```json
 {
   "extensionsGallery": {
-    "serviceUrl": "https://your-artifactory.com/artifactory/api/vscodeextensions/your-repo/_apis/public/gallery",
+    "serviceUrl": "https://your-artifactory.com/artifactory/api/aieditorextensions/your-repo/_apis/public/gallery",
     "cacheUrl": "https://vscode.blob.core.windows.net/gallery/index",
     "itemUrl": "https://marketplace.visualstudio.com/items"
   }

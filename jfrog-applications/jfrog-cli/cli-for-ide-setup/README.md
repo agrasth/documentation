@@ -117,7 +117,7 @@ The CLI automatically constructs the appropriate repository URLs:
 
 **VSCode Extensions:**
 ```
-https://[artifactory-url]/artifactory/api/vscodeextensions/[repo-key]/_apis/public/gallery
+https://[artifactory-url]/artifactory/api/aieditorextensions/[repo-key]/_apis/public/gallery
 ```
 
 **JetBrains Plugins:**
